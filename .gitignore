@@ -1,0 +1,22 @@
+# ignore folders
+data/*
+figures/*
+logs/*
+test/*
+
+# python
+__pycache__/
+*.pyc
+
+# logs
+*.log
+
+
+# ignore file types
+*.png
+*.csv
+*.log
+
+
+
+
